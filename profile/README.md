@@ -7,12 +7,10 @@ Produto principal: **[Focurant](https://github.com/focuraorg)** — operação d
 
 ## O que construímos
 
-| Peça | Repositório | Stack |
+| Peça | APP | Stack |
 |------|-------------|--------|
-| **API** | [`focurant-go-back-end`](https://github.com/focuraorg/focurant-go-back-end) | Go · PostgreSQL · sessão longa · realtime |
-| **Web** | [`focurant-front-end`](https://github.com/focuraorg/focurant-front-end) | React · TypeScript · Vite · TanStack Query · Tailwind |
+| **FOCURANT** | [`WEB`] | TypeScript · React · Tailwind CSS + Components · Go · PostgreSQL · Sessão Longa · Realtime |
 
-> Os repositórios de produto são **privados** enquanto o Focurant está em alpha.  
 > Esta página descreve a organização e o mapa do produto.
 
 ---
@@ -32,11 +30,7 @@ Produto principal: **[Focurant](https://github.com/focuraorg)** — operação d
 
 ## Princípios técnicos
 
-1. **Contrato honesto** — o front só consome o que a API expõe de propósito (sem IDs internos de gateway no JSON).  
-2. **Dumb component + hook** — UI burra; lógica de dados nos hooks.  
-3. **Sem refresh token** — 1 login → 1 sessão longa; 401 = re-login.  
-4. **Mocks honestos** — superfícies sem backend ainda rodam com dados estáticos, documentados.  
-5. **PT-BR** — documentação e copy de produto em português.
+!! **PT-BR** — documentação e copy de produto em português.
 
 ---
 
@@ -58,5 +52,5 @@ Produto principal: **[Focurant](https://github.com/focuraorg)** — operação d
 ---
 
 <p align="center">
-  <sub>Focurant · alpha · construído com Go + React</sub>
+  <sub>Focurant · Alpha/sub>
 </p>
